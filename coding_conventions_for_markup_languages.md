@@ -18,7 +18,11 @@
 #### C. 영문소문자, 숫자, 하이픈 조합
 * 영문 소문자, 숫자, 하이픈(-)만 사용할 수 있다. 
 *  하이픈(-)은 단어와 단어를 조합할 때만 사용한다. 
-*  하이픈(-)이 포함된 약속어는 숫자, 영문 소문자와 조합하여 사용할 수 있다.   
+*  하이픈(-)이 포함된 약속어는 숫자, 영문 소문자와 조합하여 사용할 수 있다.     
+
+|표 1-2 네이밍 조합 예 기본형|잘못된 예|올바른 예|
+|---|---|---|
+|section|sectionList|section-list|
 
 
 #### D. 약속어  
@@ -34,9 +38,35 @@
     #pop_container : 본문 
     #pop_content : 주요 콘텐츠  
     #pop_footer : 바닥글
+##### D.3. 객체 약속어
+    gnb(global navigation bar) : 최상위 메뉴 
+    lnb(local navigation bar) : 메인 메뉴
+    snb(sub navigation bar) : 서브 메뉴 
+    nav : 내비게이션 요소
+    path : 현재 페이지 경로
+    _area : 그룹지을 때
+    
+    
 
 ![ex_img](./img/img_ex01.png)
+###### 이미지 1-1. a.1, a.2 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
 
+##### D.3. 레이아웃 디자인 속성을 수정하려면 class를 사용한다.   
+###### 표 1-3 레이아웃 네이밍 예시
+|잘못된 예|올바른 예|
+|---|---|
+|#container#container_type1|#container.container-type1|  
+
+```html
+<div id="wrap" class=”wrap_type”> 
+	<div id="header"></div> 
+	<!--<div id="container container_type1"> -->
+	<div id="container" class="container_type1"> 
+		<div id="content"></div>
+	</div> 
+	<div id="footer"></div> 
+</div>
+```
 
 
 
