@@ -35,6 +35,8 @@
     #pop_content : 주요 콘텐츠  
     #pop_footer : 바닥글
 
+![ex_img](./img/img_ex01.png)
+
 
 
 
