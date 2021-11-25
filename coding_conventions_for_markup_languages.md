@@ -37,7 +37,9 @@
     #pop_header : 머리글
     #pop_container : 본문 
     #pop_content : 주요 콘텐츠  
-    #pop_footer : 바닥글
+    #pop_footer : 바닥글  
+![ex_img](./img/img_ex01.png)
+###### 이미지 1-1. a.1, a.2 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
 ##### D.3. 객체 약속어
     gnb(global navigation bar) : 최상위 메뉴 
     lnb(local navigation bar) : 메인 메뉴
@@ -45,13 +47,21 @@
     nav : 내비게이션 요소
     path : 현재 페이지 경로
     _area : 그룹지을 때
-    
+    tbl : 테이블
+    list : 리스트
+    bnr : 배너
+    txt : 텍스트
+    cmt : 댓글
+    cate : 카테고리
+    comm : 공용
+    fst/mid/lst : 순서
+    tit : 타이틀
+    desc : 설명
+    top/mid/bot/left/right : 위치
+    prev/next : 이전/다음
     
 
-![ex_img](./img/img_ex01.png)
-###### 이미지 1-1. a.1, a.2 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
-
-##### D.3. 레이아웃 디자인 속성을 수정하려면 class를 사용한다.   
+##### E. 레이아웃 디자인 속성을 수정하려면 class를 사용한다.   
 ###### 표 1-3 레이아웃 네이밍 예시
 |잘못된 예|올바른 예|
 |---|---|
@@ -68,6 +78,45 @@
 </div>
 ```
 
+##### F. 종속확장, 독립확장(class)  
+* 기본형 : .borard-list  
+* 종속확장 : 기본형 class에 종속되어 몇가지 소소한 속성 변경을 부여할 때에 사용. 언더바(_)로 연결.   
+```html
+<ul class=”board-list”> 
+	<li></li>
+	<li></li> 
+</ul>
+	<ul class=”board-list board-list_v1”> 
+	<li></li>
+	<li></li> 
+</ul>
+<ul class=”board-list board-list_v2”> 
+	<li></li>
+	<li></li> 
+</ul>
+```
+```css
+<style>
+	.board_list li{font-size:12px;line-height:14px;font-weight:bold}
+	.board_list_v1 li{color:#aa3;}
+	.board_list_v2 li{color:#808080;}
+</style>
+
+```  
+
+* 독립확장 : 완전 다른 타입 `.board-list2`  
+```html
+<ul class=”board-list1”> 
+	<li>board-list1</li>
+	<li>board-list1</li> 
+</ul>
+<ul class=”board-list2”> 
+	<li>board-list2</li>
+	<li>board-list2</li> 
+</ul>
+```
+
+![ex_img](./img/img_ex_f01.png)
 
 
 
