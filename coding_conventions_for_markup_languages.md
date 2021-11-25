@@ -38,8 +38,8 @@
     #pop_container : 본문 
     #pop_content : 주요 콘텐츠  
     #pop_footer : 바닥글  
-![ex_img](./img/img_ex01.png)
-###### 이미지 1-1. a.1, a.2 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
+![ex_img](./img/img_ex_d01.png)
+###### 이미지 1-1. D.1 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
 #### D.3. 객체 약속어
     gnb(global navigation bar) : 최상위 메뉴 
     lnb(local navigation bar) : 메인 메뉴
