@@ -125,7 +125,7 @@
 
 ```  
 
-* 독립확장 : 완전 다른 타입 `.board-list2`  
+* 독립확장 : 완전히 다른 타입 `.board-list2`  
 ```html
 <ul class=”board-list1”> 
 	<li>board-list1</li>
