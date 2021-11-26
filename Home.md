@@ -41,7 +41,8 @@
 ![ex_img](./img/img_ex_d01.png)
 ###### 이미지 1-1. A. 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
 #### C. 객체 약속어
-* 가능하면 축약하여 쓰되, 축약할 수 없는 것을 억지로 줄여 쓰지 않는다.  
+    
+    가능하면 축약하여 쓰되, 축약할 수 없는 것을 억지로 줄여 쓰지 않는다.   
 
     gnb(global navigation bar) : 최상위 메뉴 
     lnb(local navigation bar) : 메인 메뉴 
@@ -77,19 +78,19 @@
     thumb : 썸네일
 
 ##### D-1. 형태_의미_상태 순서로 조합한다. ex)ico_tel_on.gif  
-##### D-2. 확장자와 관계 없이 순차적으로 적용한다.  
-###### 표 1-3 이미지 약속어 순차 적용 예시
+##### D-2. 확장자와 관계 없이 순차적으로 적용한다. 
 |잘못된 예|올바른 예|
 |---|---|
-|bg_main1.png<br>  bg_main1.gif<br>  bg_main2.png|bg_main1.png<br>  bg_main2.gif<br>  bg_main3.png|  
+|bg_main1.png<br>  bg_main1.gif<br>  bg_main2.png|bg_main1.png<br>  bg_main2.gif<br>  bg_main3.png|   
+###### 표 1-3 이미지 약속어 순차 적용 예시
 
     
 
-### 1-5. 레이아웃 디자인 속성을 수정하려면 class를 사용한다.   
-###### 표 1-4 레이아웃 네이밍 예시
+### 1-5. 레이아웃 디자인 속성을 수정하려면 class를 사용한다. 
 |잘못된 예|올바른 예|
 |---|---|
-|#container#container_type1|#container.container-type1|  
+|#container#container_type1|#container.container-type1|    
+###### 표 1-4 레이아웃 네이밍 예시
 
 ```html
 <div id="wrap" class=”wrap_type”> 
@@ -103,7 +104,112 @@
 ```
 
 ### 1-6. 타입 선택자 (Type Selector)  
-### 1-7. 종속확장, 독립확장(class)  
+* 요소(태그)와 함께 ID, Class를 지정하여 스타일링 하지 않는다.  
+* 불필요한 부모, 조상 선택자의 사용을 피하는 것이 성능에 좋다.
+```css
+/* 올바르지 않은 예 : 꼭 필요한 경우가 아니라면 요소에 ID, Class를 지정하여 사용하지 않는다. */
+ul#example {...}
+div.error {...}
+
+/* 올바른 예 */
+#example {...}
+.error {...}
+```  
+### 1-7. 속성 축약
+* 코드의 효율과 가독성을 높이기 위하여 속성은 가능한 최대한 축약하여 작성한다.
+```css
+/* 올바르지 않은 예 */
+.sample{
+    border-top:none;
+    padding-top:0;
+    padding-right:2em;
+    padding-bottom:2em;
+    padding-left:2em;
+    background-image:url('background-image.jpg');
+    background-repeat:no-repeat;
+    background-position:left top;
+} 
+/* 올바른 예 */
+.sample{
+    border-top:0;
+    padding:0 2em 2em;
+    background:url('background-image.jpg') no-repeat left top;
+}
+```
+
+* 속성의 축약은 가능한 중복을 피하여 작성한다.
+```css
+/* 올바르지 않은 예 */
+.sample{
+    padding: 4em 5em 3em 5em;
+    margin: 10px 20px 10px 20px;
+} 
+/* 올바른 예 */
+.sample{
+    padding: 4em 5em 3em;
+    margin: 10px 20px;
+}
+```
+
+### 1-8. 단위 및 생략
+* 필요한 경우가 아니라면 값이 0인 경우 단위를 생략한다.  
+```css
+/*올바르지 않은 예*/
+.sample {
+    margin:0px;
+    padding:0px;
+}
+/*올바른 예*/
+.sample {
+    margin:0;
+    padding:0;
+}
+```
+
+* -1과 1사이에 값에서는 0을 생략할 수 있다.  
+```css
+.sample {
+    /*font-size:0.8rem;*/
+    font-size:.8em;
+}
+```
+
+###1-9 헥스(HEX)코드  
+* 가능하다면 3자리료 표기한다.  
+```css
+.sample {
+    /*올바르지 않은 예*/
+    color:#11aa77;
+    /*올바른 예*/
+    color:#1a7;
+}
+```
+
+###1-10 벤더 프리픽스(Vendor Prefix)  
+    
+    -webkit-  :  사파리, 크롬  
+    -moz-     :  파이어폭스  
+    -o-       :  오페라  
+    -ms-      :  익스플로러
+    
+* ** 속성이 오는 순서에 따라 순차적으로 적용되기 때문에 접두어가 붙은 속성은 먼저 작성하고 표준 속성은 가장 마지막에 작성한다. **
+* 프리픽스는 -webkit-, -moz-, -ms- , -o- 순서로 작성한다
+```css
+.sample {
+    /*올바르지 않은 예*/
+           appearance: none;
+   -webkit-appearance: none;
+      -moz-appearance: none;
+    /*올바른 예*/
+   -webkit-appearance: none;
+      -moz-appearance: none;
+           appearance: none;
+}
+```
+
+
+
+### 1-8. 종속확장, 독립확장(class)  
 * 기본형 : .borard-list  
 * 종속확장 : 기본형 class에 종속되어 몇가지 소소한 속성 변경을 부여할 때에 사용. 언더바(_)로 연결.   
 ```html
@@ -180,7 +286,6 @@
 
 ### 3-1. 파일 및 폴더 네이밍 규칙  
 
-###### 표 2-1 파일 및 폴더 네이밍 규칙 예시
 |분류|예제|설명|
 |---|---|---|
 |HTML|qna.html|'서비스 영문이름.html'|
@@ -188,5 +293,6 @@
 |CSS|qna.css|'서비스 영문이름.css' |
 |Folder|img, css, js|image , css, javascript 폴더 사용|
 |  |프로젝트폴더\메뉴명|HTML파일의 폴더 분류가 필요한 경우 사용.<br> CSS폴더 경로도 HTML폴더 경로와 동일하게 사용한다|
+###### 표 2-1 파일 및 폴더 네이밍 규칙 예시
 
 
