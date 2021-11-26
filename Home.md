@@ -250,9 +250,23 @@ div.error {...}
 ![ex_img](./img/img_ex_f01.png)
 ###### 이미지 1-2. 독립화장 예시   
 
-## 2. 선언 규칙
+## 2. 선언 규칙  
+### 1-1. 선언 순서
+위치선정 > 윤곽 > 외곽 디테일링 > 채색 > 타이포그래피 순서로 컨텐츠의 외곽부터 안쪽으로 스타일링 하는 흐름으로 선언을 권장한다.   
+ 
+    선언 우선순위  
 
-### 1-1. 선언 블록 분리  
+     1.display - 노출여부, 표현방식  
+     2.position  - 위치,좌표
+     3.width/height  
+     4.padding,margin  
+     5.border  
+     6.background  
+     7.font - 텍스트 표현방식
+     8.animation - 가장 마지막
+     9. 기타 속성
+
+### 1-2. 선언 블록 분리  
 * 선택자가 여럿일 경우 각 선택자 간 줄바꿈 하여 구분한다.
 ```css
 /*올바르지 않은 예*/
@@ -267,15 +281,47 @@ div.error {...}
 }
 ```  
 
-### 1-2. 선언 분리  
-* 속성 선언이 끝나면 새로운 속성을 선언하기 전 줄바꿈 처리 한다  
+### 1-3. 선언 분리  
+* 속성 선언이 끝나면 새로운 속성을 선언하기 전 줄바꿈 처리 한다.
 ```css
 .sample {
     background-color:#222;
-    color:#333;
     font-size:15px;
+    color:#333;
 }
 ```  
+### 1-4. 블록 내부 들여쓰기
+* 모든 블록 내부에서는 들여쓰기 한다.
+```css
+.sample {
+    background-color:#000;
+    border:1px solid #eee;
+}
+@media screen {
+    .sample {
+        background-color:#222;
+        border:1px solid #444;
+    }
+}
+```  
+
+### 1-5. 선언 종료
+* 마지막 속성에는 세미콜론을 제외해도 무방하지만, 일관성과 확장성을 위하여 모든 선언 종료시에는 세미콜론을 붙인다.
+```css
+/* 올바르지 않은 예 */
+.sample {
+    background-color:#000;
+    border:1px solid #eee
+}
+
+/* 올바른 예 */
+.sample {
+    background-color:#000;
+    border:1px solid #eee;
+}
+```
+
+
 
 
 
