@@ -41,7 +41,8 @@
 ![ex_img](./img/img_ex_d01.png)
 ###### 이미지 1-1. A. 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
 #### C. 객체 약속어
-* 가능하면 축약하여 쓰되, 축약할 수 없는 것을 억지로 줄여 쓰지 않는다.
+* 가능하면 축약하여 쓰되, 축약할 수 없는 것을 억지로 줄여 쓰지 않는다.  
+
     gnb(global navigation bar) : 최상위 메뉴 
     lnb(local navigation bar) : 메인 메뉴 
     snb(sub navigation bar) : 서브 메뉴 
