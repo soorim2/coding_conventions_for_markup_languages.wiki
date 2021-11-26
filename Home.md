@@ -42,25 +42,25 @@
 ###### 이미지 1-1. A. 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
 #### C. 객체 약속어
 * 가능하면 축약하여 쓰되, 축약할 수 없는 것을 억지로 줄여 쓰지 않는다.
-
     gnb(global navigation bar) : 최상위 메뉴 
-    lnb(local navigation bar) : 메인 메뉴
+    lnb(local navigation bar) : 메인 메뉴 
     snb(sub navigation bar) : 서브 메뉴 
-    nav : 내비게이션 요소
-    path : 현재 페이지 경로
-    _area : 그룹지을 때
-    tbl : 테이블
-    list : 리스트
-    bnr : 배너
-    txt : 텍스트
-    cmt : 댓글
-    cate : 카테고리
-    comm : 공용
-    fst/mid/lst : 순서
-    tit : 타이틀
-    desc : 설명
-    top/mid/bot/left/right : 위치
-    prev/next : 이전/다음
+    nav : 내비게이션 요소 
+    path : 현재 페이지 경로 
+    _area : 그룹지을 때 
+    tbl : 테이블 
+    list : 리스트 
+    bnr : 배너 
+    txt : 텍스트 
+    cmt : 댓글 
+    cate : 카테고리 
+    comm : 공용 
+    fst/mid/lst : 순서 
+    tit : 타이틀 
+    desc : 설명 
+    top/mid/bot/left/right : 위치 
+    prev/next : 이전/다음  
+
 #### D. 이미지 약속어
     h_ : 제목 
     p_ : 문장
