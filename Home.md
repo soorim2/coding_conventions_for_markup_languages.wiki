@@ -38,7 +38,7 @@
     #pop_container : 본문 
     #pop_content : 주요 콘텐츠  
     #pop_footer : 바닥글  
-![ex_img](./img/img_ex_d01.png)
+![img_ex_d01](https://user-images.githubusercontent.com/72370405/143794447-eadd706b-d5b4-49ea-b260-f0ccd5fe6581.png)
 ###### 이미지 1-1. A. 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
 #### C. 객체 약속어
     
@@ -247,7 +247,7 @@ div.error {...}
 </ul>
 ```
 
-![ex_img](./img/img_ex_f01.png)
+![img_ex_f01](https://user-images.githubusercontent.com/72370405/143794450-8d0a302f-c390-4c98-b584-1f2d50f9851b.png)
 ###### 이미지 1-2. 독립화장 예시   
 
 ## 2. 선언 규칙  
