@@ -185,7 +185,7 @@ div.error {...}
 }
 ```
 
-###1-10 벤더 프리픽스(Vendor Prefix)  
+### 1-10 벤더 프리픽스(Vendor Prefix)  
     
     -webkit-  :  사파리, 크롬  
     -moz-     :  파이어폭스  
