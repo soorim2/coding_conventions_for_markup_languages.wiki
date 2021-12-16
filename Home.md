@@ -38,8 +38,8 @@
     #pop_container : 본문 
     #pop_content : 주요 콘텐츠  
     #pop_footer : 바닥글  
-![img_ex_d01](https://user-images.githubusercontent.com/72370405/143794447-eadd706b-d5b4-49ea-b260-f0ccd5fe6581.png)
-###### 이미지 1-1. A. 레이아웃 약속어 예시 (출처: NHN Coding Convention for Markup Languages (HTML/CSS))  
+![레이아웃 약속어 예시](https://user-images.githubusercontent.com/72370405/146324033-87b8e9c6-58a8-4635-8fb3-7f12a762cd6d.jpg)
+###### 이미지 1-1. A. 레이아웃 약속어 예시
 #### C. 객체 약속어
     
     가능하면 축약하여 쓰되, 축약할 수 없는 것을 억지로 줄여 쓰지 않는다.   
