@@ -46,10 +46,7 @@
 
     gnb(global navigation bar) : 최상위 메뉴 
     lnb(local navigation bar) : 메인 메뉴 
-    snb(sub navigation bar) : 서브 메뉴 
     nav : 내비게이션 요소 
-    path : 현재 페이지 경로 
-    _area : 그룹지을 때 
     tbl : 테이블 
     list : 리스트 
     bnr : 배너 
@@ -359,6 +356,10 @@ div.error {...}
 ### 4-2. 수정 및 작성
 * 기존 코드와의 일관성을 유지한다.
 
+    
   
   
-Copyright 2021. STARLABS Co. all rights reserved.
+
+  
+##### Copyright 2021. STARLABS Co. all rights reserved.
+##### 이 문서는 정보 제공의 목적으로만 제공됩니다.
