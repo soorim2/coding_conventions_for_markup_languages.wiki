@@ -32,7 +32,7 @@
 
     #wrap : 페이지 전체
     #header : 머리글
-    #container : 본문
+    #main: 본문
     #content : 주요 콘텐츠
     #footer : 바닥글
 
@@ -44,7 +44,6 @@
     #pop_content : 주요 콘텐츠
     #pop_footer : 바닥글
 
-![레이아웃 약속어 예시](https://user-images.githubusercontent.com/72370405/146324033-87b8e9c6-58a8-4635-8fb3-7f12a762cd6d.jpg)
 
 ###### 이미지 1-1. A. 레이아웃 약속어 예시
 
@@ -413,6 +412,4 @@ div.error {
 
 ---
 
-##### Copyright 2021. STARLABS Co. all rights reserved.
-
-##### 이 문서는 정보 제공의 목적으로만 제공됩니다.
+##### Copyright 2022. Soorim all rights reserved.
